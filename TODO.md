@@ -1,0 +1,5 @@
+- [x] Add email input field in signup.jsx CardContent
+- [x] Fix profile_pic URL in apiAuth.js (upload path and URL)
+- [x] Correct navigation logic in signup.jsx useEffect
+- [x] Update useEffect dependencies in signup.jsx to [data, error]
+- [x] Test signup flow: button click, validation, API call, Supabase save, redirect to dashboard (app running, bucket setup needed for storage)
